@@ -1,0 +1,191 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    /* border: none; */
+    box-sizing: border-box;
+}
+
+body {
+    margin-top: 50px;
+    text-align: center;
+    font-family: sans-serif;
+    color: rgb(32, 82, 129);
+    background-color: rgb(240, 237, 233);
+    background-image: url(bg.png);
+}
+
+#tittle {
+    height: 150px;
+    width: 400px;
+}
+
+#board {
+    height: 390px;
+    width: 390px;
+    gap: 3px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    background:
+        linear-gradient(180deg,
+            #8491a3,
+            #4f5a6b);
+    border: 5px solid rgba(255, 255, 255, .85);
+    padding: 10px;
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, .9),
+        inset 0 -2px 4px rgba(0, 0, 0, .15),
+        0 10px 30px rgba(0, 0, 0, .15);
+    backdrop-filter: blur(12px);
+    border-radius: 22px;
+    box-shadow:
+        0 8px 32px rgba(255, 255, 255, .45),
+        inset 0 1px 0 rgba(255, 255, 255, .95),
+        inset 0 -1px 0 rgba(255, 255, 255, .25);
+}
+
+#board::before {
+    content: "";
+    position: absolute;
+    top: 4px;
+    left: 4px;
+    right: 4px;
+    height: 100%;
+    border-radius: 18px 18px 40px 40px;
+    background:
+        linear-gradient(rgba(255, 255, 255, .55),
+            rgba(255, 255, 255, 0));
+    pointer-events: none;
+}
+
+#board {
+    position: relative;
+}
+
+#board::after {
+    content: "";
+    position: absolute;
+    top: -8px;
+    left: -8px;
+    right: -8px;
+    bottom: -8px;
+    border-radius: 24px;
+    box-shadow:
+        0 0 25px rgba(255, 255, 255, .95),
+        0 0 50px rgba(255, 255, 255, .7);
+
+    z-index: 0;
+    pointer-events: none;
+}
+
+#board img {
+    height: 118px;
+    width: 118px;
+    border: 1px solid rgba(255, 255, 255, .4);
+    background: #f4f4f6;
+    border-radius: 8px;
+    box-shadow:
+        inset 0 2px 2px rgba(255, 255, 255, 0.8),
+        inset 0 -2px 3px rgba(0, 0, 0, 0.15),
+        0 1px 3px rgba(0, 0, 0, 0.12);
+}
+
+#board img {
+    position: relative;
+    z-index: 2;
+}
+
+#counter {
+    min-width: 180px;
+    padding: 8px 17px;
+    text-align: center;
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    border-radius: 18px;
+    background: linear-gradient(to bottom,
+            #64748b,
+            #475569);
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, .3),
+        0 10px 20px rgba(0, 0, 0, .15);
+
+}
+
+#controls {
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.glass-btn {
+
+    padding: 14px 28px;
+    border: none;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, .18);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, .4);
+    color: #1d4f7c;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow:
+        0 8px 20px rgba(0, 0, 0, .1),
+        inset 0 1px 0 rgba(255, 255, 255, .8);
+    transition: .25s;
+}
+
+.glass-btn:hover {
+    transform: translateY(-2px);
+    background: rgba(255, 255, 255, .25);
+}
+
+#startbtn {
+
+    margin-left: 17px;
+    margin-top: 25px;
+    padding: 12px 30px;
+    font-size: 18px;
+    border: none;
+    border-radius: 24px;
+    color: #0c4a6e;
+    font-weight: bold;
+    background:
+        linear-gradient(to bottom,
+            #8fd3ff,
+            #4fb6ff);
+    box-shadow:
+        0 10px 25px rgba(0, 120, 255, .3),
+        inset 0 1px 0 rgba(255, 255, 255, .8);
+    cursor: pointer;
+    transition: .25s;
+    outline: 2px solid rgba(245, 245, 245, 0.596);
+    backdrop-filter: blur(20px);
+}
+
+#startbtn:hover {
+    transform: translateY(-2px);
+    background:
+        linear-gradient(to bottom,
+            #8fd3ff,
+            #4fb6ff);
+}
+
+#musicBtn {
+
+    position: fixed;
+    left: 30px;
+    bottom: 30px;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    border: none;
+    background: rgba(255, 255, 255, .2);
+    backdrop-filter: blur(10px);
+    box-shadow:
+        0 10px 20px rgba(0, 0, 0, .12);
+    font-size: 40px;
+}
